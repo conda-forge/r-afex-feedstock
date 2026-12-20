@@ -3,7 +3,7 @@
 
 package:
   name: r-afex
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 68c5bb370579e288c4e11603a84aa637d2c44995faee10ebc2b42ebd86c03dbb
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
